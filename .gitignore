@@ -12,8 +12,7 @@ picture/*.jpg
 # 内部资料（不上线）
 github-oss-cdn-部署方案.md
 Moka AI Honor black.html
-先锋故事.xlsx
-课程链接.xlsx
+*.xlsx
 部署操作文档.md
 
 # Vercel / Node
