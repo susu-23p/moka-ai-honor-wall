@@ -1,0 +1,21 @@
+# macOS 系统文件
+.DS_Store
+
+# 原始大视频（358MB，不上线）
+vedio/Moka AI Show1.mp4
+vedio/_compress.py
+
+# 头像原图（5~8MB/张，只提交缩略图）
+picture/*.png
+picture/*.jpg
+
+# 内部资料（不上线）
+github-oss-cdn-部署方案.md
+Moka AI Honor black.html
+先锋故事.xlsx
+课程链接.xlsx
+部署操作文档.md
+
+# Vercel / Node
+node_modules
+logo.png

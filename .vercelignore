@@ -1,0 +1,17 @@
+# 部署到 Vercel 时排除的文件（避免把大文件/内部资料传上去）
+node_modules
+.git
+.gitignore
+.DS_Store
+
+# 358MB 原始视频不上线（线上只播放 15s web 版）
+vedio/Moka AI Show1.mp4
+vedio/_compress.py
+
+# 内部资料不上线
+github-oss-cdn-部署方案.md
+Moka AI Honor black.html
+先锋故事.xlsx
+课程链接.xlsx
+logo.png
+部署操作文档.md
